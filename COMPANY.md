@@ -14,4 +14,4 @@ https://www.biosolveit.de/LeadIT/
 
 http://www.compudrug.com/
 
-
+http://www.acdlabs.com/products/percepta/predictors.php
