@@ -10,3 +10,8 @@ http://www.domainex.co.uk/drug-discovery-services/computational-chemistry
 
 https://www.lhasalimited.org/products/derek-nexus.htm
 
+https://www.biosolveit.de/LeadIT/
+
+http://www.compudrug.com/
+
+
